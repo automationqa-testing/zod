@@ -1,0 +1,2 @@
+QA retest marker for TDL-129 (osv-scanner JSON report)
+Updated: 2026-12-18
